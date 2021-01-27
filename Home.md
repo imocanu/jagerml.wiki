@@ -10,6 +10,7 @@
 * `tf.compat.v1.keras.backend.set_session(tf.compat.v1.Session(config=config))`
 
 > Good to read :
-* for NLP 
-https://neptune.ai/blog/text-classification-tips-and-tricks-kaggle-competitions 👍 
+* `NLP` 
+* https://neptune.ai/blog/text-classification-tips-and-tricks-kaggle-competitions 👍 
+* https://www.kaggle.com/abhishek/approaching-almost-any-nlp-problem-on-kaggle 👍 
 
